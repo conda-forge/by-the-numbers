@@ -281,6 +281,7 @@
   "numba_rc",
   "numpy_dev",
   "numpy_rc",
+  "nvidia-cutlass-dsl_dev",
   "nvlp_rc",
   "nvpl_rc",
   "ocaml_experimental",
