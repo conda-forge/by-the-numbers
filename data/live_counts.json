@@ -4,21 +4,21 @@
   "n_members_core": 28,
   "n_members_staged_recipes": 26,
   "n_repos": 30460,
-  "n_issues": 53572,
-  "n_open_issues": 6928,
-  "n_closed_issues": 46644,
-  "n_prs": 698429,
-  "n_open_prs": 23383,
-  "n_closed_prs": 675046,
+  "n_issues": 53573,
+  "n_open_issues": 6924,
+  "n_closed_issues": 46649,
+  "n_prs": 698571,
+  "n_open_prs": 23389,
+  "n_closed_prs": 675182,
   "downloads": {
     "month": "2444552310",
     "year": "18165007982",
     "all": "52837827950"
   },
-  "n_artifacts": 4167683,
+  "n_artifacts": 4168695,
   "n_packages": 35636,
   "n_platforms": 8,
   "n_commits": null,
   "n_commits_bots": null,
-  "total_packages_size": 31218132678997
+  "total_packages_size": 31222580218208
 }
