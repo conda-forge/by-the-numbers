@@ -7,18 +7,18 @@
   "n_issues": 53624,
   "n_open_issues": 6932,
   "n_closed_issues": 46692,
-  "n_prs": 700434,
-  "n_open_prs": 23567,
-  "n_closed_prs": 676867,
+  "n_prs": 700517,
+  "n_open_prs": 23558,
+  "n_closed_prs": 676959,
   "downloads": {
     "month": "2444552310",
     "year": "18165007982",
     "all": "52837827950"
   },
-  "n_artifacts": 4176423,
-  "n_packages": 35664,
+  "n_artifacts": 4176885,
+  "n_packages": 35673,
   "n_platforms": 8,
   "n_commits": null,
   "n_commits_bots": null,
-  "total_packages_size": 31309048740227
+  "total_packages_size": 31316915442584
 }
